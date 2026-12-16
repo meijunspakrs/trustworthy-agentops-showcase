@@ -211,6 +211,120 @@ workflow rather than an exact implementation-level sequence.
 
 ---
 
+## Testing & Evaluation Results
+
+### Quantitative Results
+
+| Metric | Result |
+|---|---:|
+| Generated Agent Runs | 230 |
+| Synthetic Event Generation | 1,000+ events |
+| Passing Tests | 101/101 |
+| Overall Project Test Coverage | 91% |
+
+The test results and coverage represent overall team project
+outcomes. My individual contributions included runtime
+automation, integration testing, reproducibility verification,
+decision validation, and governance controls.
+
+### Testing Scope
+
+| Testing Area | Purpose |
+|---|---|
+| Runtime Pipeline Testing | Validate interactions between event generation, detection, and measurement components |
+| Scalability Testing | Evaluate system behavior with larger synthetic datasets |
+| Reproducibility Testing | Verify consistent data generation using deterministic seeds |
+| Governance Validation | Validate rollback rules and separation-of-duties controls |
+| Decision Validation | Verify decision records and reason-validation functionality |
+| Audit Integration | Validate structured audit records and traceability |
+| Integration Testing | Verify interactions between system components |
+| Regression Testing | Detect unintended behavior changes following system updates |
+
+### Reproducibility Verification
+
+The synthetic event generation workflow supported reproducible
+execution using deterministic random seeds.
+
+A representative execution command was:
+
+```bash
+python generate_agent_runs.py \
+  --seed 20260925 \
+  --out data/dev_runtime_test \
+  --runs 230
+```
+
+Hash-based validation was used to verify generated data
+consistency across reproducible executions.
+
+This command is provided as an illustrative example from the
+original team project. The original implementation is not
+included in this public portfolio repository.
+
+### Evaluation Principles
+
+- Maintain reproducible testing environments.
+- Separate development data from held-out evaluation data.
+- Report measured results transparently, including limitations.
+- Avoid modifying evaluation data to artificially improve metrics.
+- Use integration and regression tests to support system reliability.
+
+---
+
+## System Limitations
+
+### 1. Synthetic Data vs. Real-World Scenarios
+
+Synthetic datasets provide controlled and reproducible testing
+environments. However, they cannot fully represent the complexity,
+ambiguity, and unexpected behavior of real-world AI systems.
+
+Additional real-world evaluation would be necessary before
+production deployment.
+
+### 2. Rule-Based Policy Detection
+
+Rule-based detection depends on predefined policies and
+validation criteria.
+
+Previously unseen violation patterns or ambiguous scenarios
+may require additional rules, contextual analysis, or human review.
+
+### 3. Audit Integrity
+
+Hash-chain mechanisms improve tamper detection but cannot
+independently guarantee that trailing records have not been deleted.
+
+Audit anchoring and protected storage are important complementary
+controls for strengthening integrity verification.
+
+### 4. Rollback Constraints
+
+Not every action is reversible.
+
+The system must distinguish reversible and irreversible actions
+and reject unsupported rollback operations rather than provide
+a misleading guarantee of recovery.
+
+### 5. Test Coverage vs. Real-World Reliability
+
+Passing automated tests and achieving high test coverage
+provide evidence of software quality within the tested scope.
+
+However, they do not guarantee complete policy detection,
+production readiness, or the absence of software defects.
+
+### Future Improvements
+
+- Expand evaluation using diverse real-world scenarios.
+- Improve detection of previously unseen policy violations.
+- Strengthen automated regression testing.
+- Enhance performance monitoring and reporting dashboards.
+- Explore additional AI agent evaluation techniques.
+- Strengthen production-oriented security and deployment controls.
+
+---
+
 ## Engineering Focus
 
 - AI Agent Reliability
