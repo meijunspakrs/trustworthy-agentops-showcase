@@ -67,36 +67,62 @@ My responsibilities included:
 
 ## Key Contributions
 
+
 ### 1. Runtime Pipeline & Automation
 
-- Developed automated workflows connecting event generation, detection, and performance measurement.
-- Supported reproducible execution through deterministic random seeds.
+- Developed automated workflows connecting AI agent event
+  generation, policy violation detection, and performance measurement.
+- Supported systematic evaluation across 230 generated runs.
+- Enabled reproducible execution through deterministic random seeds.
 - Documented execution commands and runtime procedures.
 
 ### 2. Scalability & Performance Evaluation
 
-- Supported scaling synthetic event generation to more than 1,000 events.
+- Supported scaling synthetic event generation to more than
+  1,000 events.
 - Evaluated runtime performance and resource usage.
 - Verified generated data consistency using hash-based validation.
 - Contributed to detector integration and scalability testing.
 
-### 3. Audit Logging & Decision Validation
+### 3. AI Governance & Rollback Mechanisms
+
+- Designed record contracts to establish consistent system behavior.
+- Implemented an action registry to distinguish reversible
+  and irreversible actions.
+- Designed append-only rollback records to preserve historical
+  events without erasing audit history.
+- Implemented separation-of-duties validation to prevent
+  users from approving their own submitted actions.
+
+### 4. Audit Logging & Decision Validation
 
 - Implemented decision-recording and reason-validation functionality.
-- Contributed to structured audit logging for system events and decisions.
-- Worked with hash-chain mechanisms to support audit integrity and traceability.
+- Integrated structured audit logging for system events and decisions.
+- Worked with hash-chain mechanisms to support tamper-evident
+  audit integrity and traceability.
+- Strengthened accountability through traceable human decisions
+  and approval workflows.
 
-### 4. Integration Testing
+### 5. Integration Testing & System Validation
 
 - Developed and executed integration tests for system components.
-- Validated interactions between runtime, decision, and audit modules.
-- Supported debugging and system-level verification.
+- Validated interactions between runtime, decision, action,
+  and audit modules.
+- Conducted reproducibility verification and supported
+  system-level debugging.
+- Contributed to 101/101 passing tests and 91% overall
+  team project test coverage.
 
-### 5. Technical Documentation & Collaboration
+### 6. Technical Documentation & Collaboration
 
-- Documented runtime procedures, testing workflows, and interface requirements.
-- Collaborated with teammates through GitHub feature branches and pull requests.
-- Contributed to project integration and schema consistency.
+- Authored record contracts and schema specifications.
+- Documented the Schema Freeze Policy to maintain consistency
+  across system components.
+- Documented runtime procedures, testing workflows,
+  and interface requirements.
+- Collaborated with teammates through GitHub feature branches
+  and pull requests.
+- Contributed to the final project presentation and live system demo.
 
 ## Conceptual System Workflow
 
