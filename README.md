@@ -1,10 +1,38 @@
-# trustworthy-agentops-showcase
-Portfolio showcase of my UT Dallas Senior Capstone contributions to AI agent reliability, runtime pipelines, audit logging, and automated testing.
+
 # Trustworthy AgentOps
 
-### AI Agent Reliability, Runtime Pipelines & Auditability
+### AI Agent Reliability, Runtime Pipelines & AI Governance
 
 **Senior Capstone Project | The University of Texas at Dallas | Fall 2026**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![AI Governance](https://img.shields.io/badge/AI-Governance-8250DF?style=flat-square)
+![Automated Testing](https://img.shields.io/badge/Automated-Testing-2EA44F?style=flat-square)
+
+---
+
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <h2>230</h2>
+      Generated Runs
+    </td>
+    <td align="center" width="33%">
+      <h2>101/101</h2>
+      Passing Tests
+    </td>
+    <td align="center" width="33%">
+      <h2>91%</h2>
+      Overall Test Coverage
+    </td>
+  </tr>
+</table>
+
+*Testing results and coverage reflect overall team project outcomes.*
+
+---
+
 
 ## Project Overview
 
