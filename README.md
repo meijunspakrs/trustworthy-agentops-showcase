@@ -42,28 +42,39 @@ This repository serves as a portfolio showcase highlighting my individual contri
 
 ## My Role
 
-**Software Developer — Runtime Pipeline, Integration Testing & Audit Systems**
+**Software Developer — Runtime Pipeline, AI Governance & System Validation**
+
+As a member of Team 4, I contributed to the development of a trustworthy AI agent monitoring and governance system for the Legal Documents and Contracts domain.
 
 My responsibilities included:
 
 - Runtime pipeline development and automation
-- Synthetic event generation and scalability testing
-- Detector integration and performance measurement
-- Audit logging and decision validation
-- Integration testing and system verification
-- Technical documentation and GitHub collaboration
+- Synthetic event generation and reproducibility verification
+- Detector integration and performance evaluation
+- Rollback mechanisms and action registry implementation
+- Human approval and separation-of-duties validation
+- Decision recording, reason validation, and audit integration
+- Automated testing and system verification
+- Technical documentation and schema consistency
 
 ## Technical Stack
 
-| Category | Technologies |
+| Category | Technologies & Methods |
 |---|---|
 | Programming | Python |
+| Backend Development | FastAPI |
 | Automation | PowerShell, CLI |
 | Data Formats | JSON, JSONL |
-| Testing | Unit Testing, Integration Testing |
-| Security & Reliability | SHA-256, Hash Chains, Audit Logging |
+| AI Governance | Policy Enforcement, Human-in-the-Loop |
+| Safety Controls | Rollback, Action Registry, Separation of Duties |
+| Testing | Unit Testing, Integration Testing, Regression Testing |
+| Data Validation | Deterministic Seeds, Hash-Based Validation |
+| Security & Reliability | SHA-256, Hash Chains, Append-Only Audit Logging |
+| Performance Evaluation | Runtime Measurement, Scalability Testing |
 | Version Control | Git, GitHub |
 | Development Workflow | Feature Branches, Pull Requests, Code Review |
+| Documentation | Markdown, Mermaid, Schema Specifications |
+
 
 ## Key Contributions
 
@@ -126,15 +137,35 @@ My responsibilities included:
 
 ## Conceptual System Workflow
 
+The following diagram provides a high-level overview of the
+Trustworthy AgentOps architecture, including runtime monitoring,
+AI governance, human oversight, auditability, and performance evaluation.
+
 ```mermaid
 flowchart TD
-    A[Event Generation] --> B[Detection Engine]
-    B --> C[Verdict and Decision]
-    C --> D[Audit Logging]
-    D --> E[Viewer and Reporting]
-    B --> F[Performance Measurement]
-    F --> G[Evaluation Results]
+    A[Synthetic Event Generation] --> B[Policy Detection Engine]
+    B --> C[Verdict and Decision Records]
+    C --> D[Human Approval Workflow]
+    D --> E[Action Registry]
+    E --> F[Action and Rollback Records]
+    F --> G[Tamper-Evident Audit Log]
+    G --> H[Viewer and Reporting]
+
+    B --> I[Performance Measurement]
+    I --> J[Evaluation Results]
+
+    classDef contribution fill:#DBEAFE,stroke:#2563EB,color:#1E3A8A
+    classDef evaluation fill:#DCFCE7,stroke:#16A34A,color:#14532D
+
+    class C,D,E,F,G contribution
+    class I,J evaluation
 ```
+
+The highlighted governance and audit components represent key
+areas of my individual contributions within the team project.
+
+This diagram illustrates conceptual relationships rather than
+the exact execution sequence of the production pipeline.
 
 ## Engineering Focus
 
