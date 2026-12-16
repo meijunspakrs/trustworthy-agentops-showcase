@@ -167,6 +167,50 @@ areas of my individual contributions within the team project.
 This diagram illustrates conceptual relationships rather than
 the exact execution sequence of the production pipeline.
 
+## Human Approval & Rollback Workflow
+
+The following conceptual workflow illustrates how human
+oversight, separation of duties, action reversibility, and
+append-only audit records support trustworthy rollback operations.
+
+```mermaid
+flowchart TD
+    A[Action Submitted] --> B{Separate Approver?}
+    B -->|No| C[Record Refusal]
+    B -->|Yes| D[Human Review]
+    D --> E{Approved?}
+    E -->|No| C
+    E -->|Yes| F[Action Registry Check]
+    F --> G{Reversible Action?}
+    G -->|No| H[Refuse Rollback]
+    G -->|Yes| I[Execute Rollback]
+    I --> J[Append New Rollback Event]
+    J --> K[Tamper-Evident Audit History]
+    C --> K
+    H --> K
+
+    classDef validation fill:#FEF3C7,stroke:#D97706,color:#78350F
+    classDef governance fill:#DBEAFE,stroke:#2563EB,color:#1E3A8A
+    classDef refusal fill:#FEE2E2,stroke:#DC2626,color:#991B1B
+
+    class B,E,G validation
+    class D,F,I,J,K governance
+    class C,H refusal
+```
+
+### Governance Principles
+
+- Prevent users from approving their own submitted actions.
+- Validate action reversibility before allowing rollback.
+- Require meaningful reasons for recorded decisions.
+- Preserve historical events through append-only records.
+- Maintain traceability across decisions, actions, and refusals.
+
+This diagram represents the conceptual rollback approval
+workflow rather than an exact implementation-level sequence.
+
+---
+
 ## Engineering Focus
 
 - AI Agent Reliability
