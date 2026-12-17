@@ -33,12 +33,123 @@
 
 ---
 
-
 ## Project Overview
 
 Trustworthy AgentOps is a team-based senior capstone project focused on improving the reliability, transparency, and traceability of AI agent systems through automated detection, runtime monitoring, audit logging, and systematic evaluation.
 
 This repository serves as a portfolio showcase highlighting my individual contributions to the project.
+
+## Project Screenshots & Demo
+
+The following screenshots are captured from the live
+demonstration of our Trustworthy AgentOps senior capstone
+project using synthetic contract-review data.
+
+### 1. Runtime Pipeline & Monitoring Dashboard
+
+![Runtime Dashboard](screenshots/01-runtime-dashboard.webp)
+
+- Generated 1,154 synthetic events across 230 agent runs.
+- Displayed 26 detector verdicts, including 23 violations,
+  1 indeterminate case, and 2 incomplete traces.
+- Supported runtime monitoring and systematic evaluation.
+
+### 2. Rule-Based Policy Violation Detection
+
+![Policy Violation](screenshots/02-policy-violation.webp)
+
+The detector identifies policy violations and presents
+structured evidence for human review.
+
+This example demonstrates an approval-threshold violation
+in a synthetic $250,000 contract with a missing approval
+reference.
+
+### 3. Human-in-the-Loop Decision Making
+
+![Human Review](screenshots/03-human-review.webp)
+
+- Supports approve, reject, and stop decisions.
+- Requires a written justification from the reviewer.
+- Preserves previous decisions for accountability
+  and traceability.
+
+### 4. Action Approval & Separation of Duties
+
+![Action Approval](screenshots/04-action-approval.webp)
+
+The action management workflow separates action submission
+from approval.
+
+A different person must approve the submitted action,
+while the action registry identifies whether the action
+is reversible.
+
+### 5. Successful Rollback
+
+![Rollback Success](screenshots/05-rollback-success.webp)
+
+The system demonstrates successful rollback of a
+reversible configuration action, displaying its before
+and after states.
+
+Rollback is recorded as a new event rather than
+deleting or overwriting the original action history.
+
+### 6. Action Lifecycle Management
+
+![Action Lifecycle](screenshots/06-action-lifecycle.webp)
+
+The system preserves action status, submitter and
+approver information, and reversibility classification
+throughout the action lifecycle.
+
+The demonstration shows an action with a Rolled back
+status while retaining its historical information.
+
+### 7. Audit Logging & Decision Traceability
+
+![Audit Traceability](screenshots/07-audit-traceability.webp)
+
+The searchable audit viewer supports filtering by:
+
+- Run ID
+- Policy rule
+- Reviewer
+- Verdict
+- Date range
+
+This enables users to trace detector findings,
+human decisions, and historical audit records.
+
+### 8. Tamper-Evident Audit Verification
+
+![Tamper Detection](screenshots/08-tamper-detection.webp)
+
+The team demonstration verified the integrity of
+257 audit records.
+
+- Initial verification: PASSED.
+- After intentional record modification: FAILED
+  due to a record hash mismatch.
+- After restoring the original record: PASSED.
+
+This demonstrates the system's ability to detect
+record modification through hash-based integrity checks.
+
+---
+
+**My contribution:** Runtime pipeline integration,
+rollback mechanisms, action registry implementation,
+separation-of-duties validation, decision recording,
+audit integration, system testing, and technical
+documentation.
+
+**Project scope:** These screenshots demonstrate
+collaborative team outcomes using synthetic data
+in an academic prototype, not a production system.
+
+---
 
 ## My Role
 
