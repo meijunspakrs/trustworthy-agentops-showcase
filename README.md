@@ -3,7 +3,11 @@
 
 ### AI Agent Reliability, Runtime Pipelines & AI Governance
 
-**Senior Capstone Project | The University of Texas at Dallas | Fall 2026**
+**Team Senior Capstone Project | UT Dallas | CS 4485 | Fall 2026**
+
+This repository is a personal portfolio showcasing my individual
+contributions to a collaborative senior capstone project.
+It is not an official UT Dallas release.
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
@@ -189,8 +193,24 @@ My responsibilities included:
 
 ## Key Contributions
 
+### 1. Fault Injection Testing & System Reliability
 
-### 1. Runtime Pipeline & Automation
+- Conducted fault injection testing and identified a
+  decision/audit write-ordering bug.
+- Developed 14 automated tests in Week 8, including
+  failure-recovery checks.
+- Added 15 additional automated tests in Week 11
+  (PR #29), increasing overall code coverage from
+  87% to 90%.
+- Identified missing fault scenarios and improved
+  detector output from 16 to 26 cases.
+- Conducted integration testing, failure-recovery
+  verification, and reproducibility checks.
+- Verified 101 passing automated tests and 91%
+  overall project code coverage following PR #35.
+
+  
+### 2. Runtime Pipeline & Automation
 
 - Developed automated workflows connecting AI agent event
   generation, policy violation detection, and performance measurement.
@@ -198,7 +218,7 @@ My responsibilities included:
 - Enabled reproducible execution through deterministic random seeds.
 - Documented execution commands and runtime procedures.
 
-### 2. Scalability & Performance Evaluation
+### 3. Scalability & Performance Evaluation
 
 - Supported scaling synthetic event generation to more than
   1,000 events.
@@ -206,7 +226,7 @@ My responsibilities included:
 - Verified generated data consistency using hash-based validation.
 - Contributed to detector integration and scalability testing.
 
-### 3. AI Governance & Rollback Mechanisms
+### 4. AI Governance & Rollback Mechanisms
 
 - Designed record contracts to establish consistent system behavior.
 - Implemented an action registry to distinguish reversible
@@ -216,7 +236,7 @@ My responsibilities included:
 - Implemented separation-of-duties validation to prevent
   users from approving their own submitted actions.
 
-### 4. Audit Logging & Decision Validation
+### 5. Audit Logging & Decision Validation
 
 - Implemented decision-recording and reason-validation functionality.
 - Integrated structured audit logging for system events and decisions.
@@ -225,7 +245,7 @@ My responsibilities included:
 - Strengthened accountability through traceable human decisions
   and approval workflows.
 
-### 5. Integration Testing & System Validation
+### 6. Integration Testing & System Validation
 
 - Developed and executed integration tests for system components.
 - Validated interactions between runtime, decision, action,
@@ -235,7 +255,7 @@ My responsibilities included:
 - Contributed to 101/101 passing tests and 91% overall
   team project test coverage.
 
-### 6. Technical Documentation & Collaboration
+### 7. Technical Documentation & Collaboration
 
 - Authored record contracts and schema specifications.
 - Documented the Schema Freeze Policy to maintain consistency
